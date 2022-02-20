@@ -1,4 +1,6 @@
-
+# TEAM 6
+Problem Statement : TWO WHEELED BALANCING ROBOT\
+## TEAM MEMBERS\
 |NAME| USN|
 |:------------|:------------|
 |PREETHAM R DIVATE|01FE19BAR047|
