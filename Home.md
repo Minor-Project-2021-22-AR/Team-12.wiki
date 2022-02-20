@@ -1,5 +1,5 @@
 # TEAM 6
-### Problem Statement : TWO WHEELED BALANCING ROBOT
+### PROBLEM STATEMENT : TWO WHEELED BALANCING ROBOT
 ## TEAM MEMBERS:
 |NAME| USN|
 |:------------|:------------|
