@@ -6,6 +6,6 @@
 |PRADEEPA SIDDAPPA HALAGERI|01FE19BAR050|
 |VIDHYADHARASWAMI NEGALURMATA|01FE19BAR054|
 
-**Team Guide:
-**Prof. Arun C Giriyarpur
+**Team Guide:**
+**Prof. Arun C Giriyarpur**
 **Dr. Sachin Karadagi**
