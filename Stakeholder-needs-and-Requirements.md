@@ -12,5 +12,47 @@
    Hardware should be easily accessible to the users.
 
 ## Requirements
-1.Safe to use
-2.Ease of 
+1.Safe to use\
+2.Ease of Maintenance\
+3.Light weight\
+4.Durable\
+5.Cost effective\
+6.Easily available\
+7.Good battery power life\
+8.Replace of 3D prints\
+9.Ease of assembly and disassembly\
+10.Easy to access hardware\
+11.Easy to program and reprogram\
+12.Carry a small payload\
+13.Stable load\
+14.Battery charge indication \
+15.Battery life of atleast 1 year\
+16.Easy to operate\
+17.Obstacle avoidance\
+18.It should not harm its surrounding\
+19.Emergency stop button\
+20.Low power consumption\
+21.User freindly\
+22.Aesthetically pleasing\
+23.Easy to clean\
+24.Avoid self harm\
+25.Problem solving skills\
+26.User guide\
+27.High reliability\
+28.Ease of manufacturing\
+29.Eco-freindly\
+30.Ease of recycling\
+31.Work independently\
+32.Less noise\
+33.Electrically safe circuits\
+34.Easy to clean\
+35.Alaram systems\
+36.Easy to build \
+37.Good stability\
+38.Attractive geometry\
+39.Smart geometry\
+40.Automatic\
+41.Simple\compact\
+42.Transport load\
+43.Well balanced\
+44.Modular\
