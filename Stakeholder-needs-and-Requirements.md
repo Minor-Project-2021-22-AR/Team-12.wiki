@@ -10,3 +10,7 @@
 9.Students should be able to identify components, interfaces, and modules or subsystems easily.\
 10.Students should be able to program and reprogram them easily,
    Hardware should be easily accessible to the users.
+
+## Requirements
+1.Safe to use
+2.Ease of 
