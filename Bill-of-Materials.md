@@ -1,1 +1,6 @@
-|SI|Part Name|Specifications|Quantity|Approximate Price|
+|SI no|Part Name|Specifications|Quantity|Approximate Price|
+|:--|:--|:--|:--|:--|
+||||||
+||||||
+||||||
+||||||
