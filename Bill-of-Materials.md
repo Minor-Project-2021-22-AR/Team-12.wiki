@@ -6,4 +6,5 @@
 |4|BO Motor||||
 |5|BO Wheel||||
 |6|18650 Battery Auduino||||
-|7|18650||||
+|7|18650 Battery Holder||||
+|8|||||
