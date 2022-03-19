@@ -1,6 +1,6 @@
 Welcome to the Team-12 wiki!
 # TEAM 6
-### PROBLEM STATEMENT : TWO WHEELED BALANCING ROBOT
+### TWO WHEELED BALANCING ROBOT
 ## TEAM MEMBERS:
 |NAME| USN|
 |:------------|:------------|
